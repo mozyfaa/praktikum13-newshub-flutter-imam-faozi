@@ -1,0 +1,19 @@
+# Windows / macOS / IDE
+.DS_Store
+Thumbs.db
+**/.idea/
+**/.vscode/
+**/*.iml
+**/.env
+
+# Flutter build & generated files
+**/build/
+**/.dart_tool/
+**/.packages
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/windows/flutter/ephemeral/
+**/linux/flutter/ephemeral/
+**/macos/Flutter/ephemeral/
+**/android/.gradle/
+**/android/local.properties
